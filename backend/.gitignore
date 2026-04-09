@@ -1,0 +1,101 @@
+# =========================
+# 🐍 Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# =========================
+# 📦 Dependencies / Packaging
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# 🔐 Environment Variables
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# 📊 Logs & Runtime Files
+# =========================
+*.log
+logs/
+*.out
+
+# =========================
+# 🧠 ML Models (IMPORTANT)
+# =========================
+*.pt
+*.pth
+*.h5
+*.onnx
+models/
+checkpoints/
+
+# =========================
+# 📁 Data Files (Large datasets)
+# =========================
+data/
+datasets/
+*.csv
+*.json
+*.zip
+*.tar.gz
+
+# =========================
+# 🖼️ Uploads / Outputs
+# =========================
+uploads/
+outputs/
+results/
+
+# =========================
+# 🧪 Testing / Coverage
+# =========================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# =========================
+# 🧰 IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# 🖥️ OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# ⚡ FastAPI / Uvicorn
+# =========================
+*.pid
+*.db
+*.sqlite3
+
+# =========================
+# 🐳 Docker (optional)
+# =========================
+docker-compose.override.yml
+
+# =========================
+# 🔄 Temporary files
+# =========================
+tmp/
+temp/
